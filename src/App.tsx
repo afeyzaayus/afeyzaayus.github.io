@@ -911,6 +911,43 @@ export default function App() {
     }
   }, [dark])
 
+  // The browser handles the URL hash before React has rendered the sections, so
+  // direct links such as /#writing would otherwise stay at the top of the page.
+  useEffect(() => {
+    const target = document.getElementById(window.location.hash.slice(1))
+    if (!target) return
+
+    let cancelled = false
+    const scrollToTarget = () => {
+      if (!cancelled) target.scrollIntoView({ behavior: 'instant' })
+    }
+    const cancel = () => {
+      cancelled = true
+    }
+
+    scrollToTarget()
+
+    // Fonts and project images change the height of the content above the target
+    // as they load, so align once more afterwards unless the visitor has moved on.
+    const pendingImages = Array.from(document.images)
+      .filter((img) => !img.complete)
+      .map(
+        (img) =>
+          new Promise<void>((resolve) => {
+            img.addEventListener('load', () => resolve(), { once: true })
+            img.addEventListener('error', () => resolve(), { once: true })
+          }),
+      )
+    Promise.all([document.fonts.ready, ...pendingImages]).then(scrollToTarget)
+
+    const userEvents = ['wheel', 'touchstart', 'pointerdown', 'keydown'] as const
+    userEvents.forEach((name) => window.addEventListener(name, cancel, { once: true, passive: true }))
+    return () => {
+      cancel()
+      userEvents.forEach((name) => window.removeEventListener(name, cancel))
+    }
+  }, [])
+
   const navItems = [
     { label: t.nav.about, href: '#about' },
     { label: t.nav.work, href: '#work' },
