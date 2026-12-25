@@ -1,7 +1,7 @@
 {
   "title": "Ayşe Feyza Serbest — Portfolio",
-  "description": "Ayşe Feyza Serbest — Gebze Teknik Üniversitesi Bilgisayar Mühendisliği öğrencisi. Backend, robotik ve otonom sistemler üzerine projeler, yarışmalar ve yazılar.",
-  "language": "tr",
+  "description": "Ayşe Feyza Serbest — Computer Engineering student at Gebze Technical University. Projects, competitions and articles on backend, robotics and autonomous systems.",
+  "language": "en",
   "robots": {
     "index": true
   },

@@ -22,8 +22,8 @@ const translations = {
     about: {
       label: 'About',
       heading: 'Systems, software,\nand autonomy.',
-      body: 'I\'m a fourth-year Computer Engineering student at Gebze Technical University, working at the intersection of systems programming, backend development, and applied engineering. I\'ve spent the last two years building UAV software, OCR-based systems, and mathematical models. This term, I\'m taking Introduction to Digital Integrated Circuits, Symbolic Computation, and Object Oriented Analysis and Design.',
-      body2: 'I\'m currently a Candidate Engineer at TUSMEC, working on swarm robotics simulation and digital twins, and I contribute to the TEKNOFEST UAV Competition as part of the software team. I\'m passionate about AI and always looking for the next hard problem to solve. I believe in keeping only what\'s essential, and cutting out everything else. Outside of work, I like going for walks, attending concerts, learning to play electric guitar, and volunteering with LÖSEV (Foundation for Children with Leukemia) on social responsibility initiatives.',
+      body: 'I\'m a fourth-year Computer Engineering student at Gebze Technical University, working at the intersection of systems programming, backend development, and applied engineering. I\'ve spent the last two years building UAV software and mathematical models. This term, I\'m taking Introduction to Digital Integrated Circuits, Symbolic Computation, and Object Oriented Analysis and Design.',
+      body2: 'I worked on swarm robotics at TUSMEC, first as an Intern and then as a Candidate Engineer, and I lead the software team of GTU Kuzgun in the TEKNOFEST UAV Competition. I\'m passionate about AI and always looking for the next hard problem to solve. I believe in keeping only what\'s essential, and cutting out everything else. Outside of work, I like going for walks, attending concerts, learning to play electric guitar, and volunteering with LÖSEV (Foundation for Children with Leukemia) on social responsibility initiatives.',
       available: 'Open to opportunities',
     },
     work: {
@@ -35,7 +35,7 @@ const translations = {
           year: '2026',
           title: 'Predictive APF — Swarm Simulation Engine',
           role: 'TUSMEC Internship Project',
-          desc: 'A heterogeneous swarm simulation engine built in Python that simulates six agent types at once — UAV, UGV, AMR, USV, UUV, and rockets. I extended the classic Artificial Potential Field (APF) method into PAPF (Predictive APF), which looks ahead along an agent\'s direction of motion to avoid collisions earlier, reaching a 3–5x larger safety margin than classic APF in testing. Built with NumPy, Pygame, and an optional ROS 2 / RViz bridge, with 99% test coverage.',
+          desc: 'A heterogeneous swarm simulation engine built in Python that simulates six agent types at once — UAV, UGV, AMR, USV, UUV, and rockets. I extended the classic Artificial Potential Field (APF) method into PAPF (Predictive APF), which looks ahead along an agent\'s direction of motion to avoid collisions earlier, reaching a 3–5x larger safety margin than classic APF in testing. Built with NumPy, Pygame, and an optional ROS 2 / RViz bridge, and backed by 83 automated tests with 98% line coverage of the core modules.',
           tags: ['Python', 'Pygame', 'NumPy', 'ROS 2'],
           image: '/papf-simulation.png',
           url: 'https://github.com/afeyzaayus/Predictional-Artificial-Potential-Field',
@@ -137,24 +137,16 @@ const translations = {
       heading: 'Where I\'ve\nworked',
       items: [
         {
-          date: 'Jul 2026 –',
+          date: 'Jul 2026 – Dec 2026',
           title: 'Candidate Engineer',
           company: 'TUSMEC — Swarm Robot Technology',
           groups: [
             {
-              heading: 'Game, Simulation & Digital Twin',
-              bullets: [
-                'Developing a Unity-based robotic simulation environment and contributing to the implementation of robot-related scenarios.',
-                'Processing and integrating backend data into the simulation environment.',
-                'Implementing and validating object and system behaviors according to the defined Finite State Machine (FSM) architecture.',
-              ],
-            },
-            {
               heading: 'Swarm Intelligence & Fleet Management',
               bullets: [
-                'Developing and testing UAV and UGV systems in ROS/Gazebo-based simulated environments.',
-                'Working on mapping and localization for autonomous robotic systems.',
-                'Contributing to the simulation and testing of multi-robot systems across different terrain and operational scenarios.',
+                'Developed and tested UAV and UGV systems in ROS/Gazebo-based simulation environments.',
+                'Worked on mapping and localization for autonomous robotic systems.',
+                'Contributed to the simulation and testing of multi-robot systems across varied terrain and operational scenarios.',
               ],
             },
           ],
@@ -168,7 +160,7 @@ const translations = {
               heading: '',
               bullets: [
                 'Developed a robot simulation engine using Pygame, enabling robots to navigate toward predefined targets while avoiding obstacles.',
-                'Implemented the Potential Field-based Artificial Potential Field (PAPF) algorithm for autonomous path planning and obstacle avoidance.',
+                'Extended the classic Artificial Potential Field (APF) algorithm into a predictive variant (PAPF) for autonomous path planning and obstacle avoidance.',
                 'Integrated the simulation engine into a web-based control and visualization panel using Django.',
                 'Developed a Return on Investment (ROI) calculation module to evaluate the performance and efficiency of the simulated robotic solutions.',
                 'Worked on the integration of simulation, backend services, and web-based visualization components.',
@@ -188,19 +180,19 @@ const translations = {
         },
         {
           name: 'Programming & Frameworks',
-          items: ['C', 'C++', 'Java', 'Node.js', 'Python', 'Django', 'SQL'],
+          items: ['C', 'C++', 'Java', 'Assembly', 'Python', 'Django', 'Node.js', 'Express.js', 'SQL', 'PostgreSQL'],
         },
         {
-          name: 'Simulation & Game',
-          items: ['Gazebo', 'Unity', 'Pygame'],
+          name: 'Machine Learning & Vision',
+          items: ['YOLO', 'Scikit-learn', 'Pandas'],
         },
         {
           name: 'Systems & Networking',
           items: ['Linux / Unix', 'Operating Systems Concepts', 'Networking Fundamentals'],
         },
         {
-          name: 'Robotics & Autonomous Systems',
-          items: ['ROS 2', 'ArduPilot', 'Mission Planner', 'MAVLink', 'Mapping & Localization', 'Path Planning'],
+          name: 'Robotics & Simulation',
+          items: ['ROS 2', 'Gazebo', 'Pygame', 'ArduPilot', 'Mission Planner', 'MAVLink', 'Mapping & Localization', 'Path Planning'],
         },
         {
           name: 'Tools & Collaboration',
@@ -215,8 +207,8 @@ const translations = {
         {
           date: '2024 –',
           title: 'TEKNOFEST 2026 International UAV Competition',
-          role: 'GTU Kuzgun Team — Fixed Wing, Software Team Member',
-          desc: 'Software team member for GTU Kuzgun\'s Fixed Wing category since 2024. Our team placed 4th in the world at TEKNOFEST 2026.',
+          role: 'GTU Kuzgun Team — Fixed Wing, Software Team Lead',
+          desc: 'On GTU Kuzgun\'s software team in the Fixed Wing category since 2024, and currently leading it. Our team placed 4th in the world at TEKNOFEST 2026.',
         },
         {
           date: 'Dec 2025',
@@ -251,6 +243,7 @@ const translations = {
       body: 'I\'m currently open to internships, collaborations, and interesting problems. If you have something in mind, I\'d love to hear from you.',
       email: 'aysefeyzaserbest@gmail.com',
       emailLabel: 'Send an email',
+      linksLabel: 'Online',
       links: [
         { label: 'LinkedIn', href: 'https://linkedin.com/in/ayşe-feyza-serbest-837716253/' },
         { label: 'GitHub', href: 'https://github.com/afeyzaayus' },
@@ -259,6 +252,7 @@ const translations = {
     },
     footer: {
       copy: 'Ayşe Feyza Serbest. Built with intention.',
+      top: 'Top',
     },
   },
   tr: {
@@ -275,15 +269,15 @@ const translations = {
       greeting: 'Merhaba, ben',
       name: 'Ayşe Feyza Serbest',
       role: 'Bilgisayar Mühendisliği Öğrencisi',
-      tagline: 'UAV görüntü işlemeden sürü robotik simülasyonlarına kadar, arka uç sistemleri ve otonom robotik yazılımları geliştiriyorum.',
+      tagline: 'İHA görüntü işlemeden sürü robotik simülasyonlarına kadar, arka uç sistemleri ve otonom robotik yazılımları geliştiriyorum.',
       cta: 'Projeler',
       ctaSecondary: 'İletişime Geç',
     },
     about: {
       label: 'Hakkımda',
       heading: 'Sistemler, yazılım\nve otonomi.',
-      body: 'Gebze Teknik Üniversitesi\'nde dördüncü sınıf Bilgisayar Mühendisliği öğrencisiyim; sistem programlama, arka uç geliştirme ve uygulamalı mühendisliğin kesiştiği noktada çalışıyorum. Son iki yıldır İHA yazılımları, OCR tabanlı sistemler ve matematiksel modeller üzerinde çalışıyorum. Bu dönem Introduction to Digital Integrated Circuits, Symbolic Computation ve Object Oriented Analysis and Design derslerini alıyorum.',
-      body2: 'Şu anda TUSMEC\'te sürü robotiği simülasyonu ve dijital ikizler üzerinde çalışan bir Aday Mühendis\'im, ayrıca TEKNOFEST İHA Yarışması\'nda yazılım takımı üyesi olarak yer alıyorum. Yapay zekaya tutkuyla bağlıyım ve her zaman çözülecek yeni bir problem arıyorum. Sadece gerekli olanı bırakmaya, gereksiz her şeyi çıkarmaya inanıyorum. İş dışında yürüyüş yapıyor, konserlere gidiyor, elektrogitar öğrenmeye çalışıyor ve LÖSEV gönüllüsü olarak sosyal sorumluluk projelerinde yer alıyorum.',
+      body: 'Gebze Teknik Üniversitesi\'nde dördüncü sınıf Bilgisayar Mühendisliği öğrencisiyim; sistem programlama, arka uç geliştirme ve uygulamalı mühendisliğin kesiştiği noktada çalışıyorum. Son iki yıldır İHA yazılımları ve matematiksel modeller üzerinde çalışıyorum. Bu dönem Introduction to Digital Integrated Circuits, Symbolic Computation ve Object Oriented Analysis and Design derslerini alıyorum.',
+      body2: 'TUSMEC\'te önce stajyer, ardından Aday Mühendis olarak sürü robotiği üzerinde çalıştım; TEKNOFEST İHA Yarışması\'nda ise GTÜ Kuzgun\'un yazılım takımına liderlik ediyorum. Yapay zekâya tutkuyla bağlıyım ve her zaman çözülecek yeni bir problem arıyorum. Sadece gerekli olanı bırakmaya, gereksiz her şeyi çıkarmaya inanıyorum. İş dışında yürüyüş yapıyor, konserlere gidiyor, elektrogitar öğrenmeye çalışıyor ve LÖSEV gönüllüsü olarak sosyal sorumluluk projelerinde yer alıyorum.',
       available: 'Fırsatlara açığım',
     },
     work: {
@@ -295,7 +289,7 @@ const translations = {
           year: '2026',
           title: 'Predictive APF — Sürü Simülasyon Motoru',
           role: 'TUSMEC Stajı Projesi',
-          desc: 'Python ile geliştirdiğim, İHA, İKA, AMR, USV, UUV ve roket olmak üzere altı farklı ajan tipini aynı anda simüle eden heterojen bir sürü simülasyon motoru. Klasik Artificial Potential Field (APF) yöntemini, hareket yönünde ileriye bakan bir tahmin noktası kullanarak çarpışmadan önce erken kaçınma sağlayan PAPF (Predictive APF) ile geliştirdim; testlerde klasik APF\'ye göre 3–5 kat daha geniş güvenlik marjı elde ettim. NumPy, Pygame ve isteğe bağlı ROS 2 / RViz entegrasyonuyla geliştirdim, %99 test kapsamına sahip.',
+          desc: 'Python ile geliştirdiğim, İHA, İKA, AMR, insansız deniz aracı (USV), insansız su altı aracı (UUV) ve roket olmak üzere altı farklı ajan tipini aynı anda simüle eden heterojen bir sürü simülasyon motoru. Klasik Artificial Potential Field (APF) yöntemini, hareket yönünde ileriye bakan bir tahmin noktası kullanarak çarpışmadan önce erken kaçınma sağlayan PAPF (Predictive APF) ile geliştirdim; testlerde klasik APF\'ye göre 3–5 kat daha geniş güvenlik marjı elde ettim. NumPy, Pygame ve isteğe bağlı ROS 2 / RViz entegrasyonuyla geliştirdim; 83 otomatik testle çekirdek modüllerde %98 satır kapsamına sahip.',
           tags: ['Python', 'Pygame', 'NumPy', 'ROS 2'],
           image: '/papf-simulation.png',
           url: 'https://github.com/afeyzaayus/Predictional-Artificial-Potential-Field',
@@ -312,7 +306,7 @@ const translations = {
         {
           year: '2026',
           title: 'Sistem Programlama — CSE344',
-          role: 'GTU Ders Projeleri',
+          role: 'GTÜ Ders Projeleri',
           desc: 'Gebze Teknik Üniversitesi CSE344 Sistem Programlama dersi kapsamında, Linux/UNIX ortamında POSIX standartlarıyla C dilinde geliştirdiğim yedi proje (altı ödev ve bir final projesi). Bu projeler sayesinde düşük seviyeli dosya I/O, süreç yönetimi ve sinyaller, pipe ve FIFO\'lar, mutex, koşul değişkeni ve semafor ile POSIX thread\'ler, TCP/UDP socket\'ler, mesaj kuyrukları ile select, poll ve epoll tabanlı I/O çoğullamayı uyguladım. Final projesinde tüm bu kavramları, thread-pool mimarili, düzgün kapanabilen ve yoğun eşzamanlı yük altında kilitlenmeyi önleyen çok iş parçacıklı bir ağ sunucusunda birleştirdim.',
           tags: ['C', 'POSIX Threads', 'Sockets', 'IPC', 'Linux'],
           image: '',
@@ -321,7 +315,7 @@ const translations = {
         {
           year: '2026',
           title: 'AlchemyLang — Kendi Programlama Dilim',
-          role: 'GTU CSE341 Ders Projesi',
+          role: 'GTÜ CSE341 Ders Projesi',
           desc: 'CSE341 Programlama Dilleri dersi için tasarlayıp geliştirdiğim, simya temalı alana özel bir programlama dili (DSL): maddeler tanımlanıyor, bunları dönüştüren tarifler yazılıyor ve sonuçlar simüle ediliyor. Amacı, programlama dili teorisini pratikte uygulamaktı. Python ile, harici bağımlılık olmadan ve iki aşamada geliştirdim — önce sözdizimi hatası raporlamalı, kendi yazdığım bir lexer, recursive-descent parser ve AST; ardından statik tip denetleyicisi ile çalışma zamanı hata yönetimine sahip bir tree-walking yorumlayıcı. AlchemyLang, bir dilin arka planda nasıl çalıştığını — kaynak metnin token\'lara ve sözdizimi ağacına dönüşmesinden tip denetimine ve çalıştırılmasına kadar — uygulamalı olarak öğrenmemi sağladı.',
           tags: ['Python', 'Lexer', 'Parser', 'Type Checker', 'Interpreter'],
           image: '',
@@ -332,7 +326,7 @@ const translations = {
           title: 'Otonom Yangın Söndürme Robotu',
           role: 'Geliştirici & Sistem Entegratörü',
           desc: 'CSE 396 Bilgisayar Mühendisliği Projesi dersi kapsamında ekip olarak geliştirdiğimiz otonom bir araç: yangını tespit ediyor, ona doğru yöneliyor ve belirlenen menzile girdiğinde söndürme mekanizmasını tetikliyor; görüntü işleme ile donanım kontrolünü tek bir sistemde birleştiriyor. Geliştirici ve sistem entegratörü olarak canlı kamera görüntüsünde YOLO modeliyle yangın tespiti yaptım, hedefin kadraj içindeki konumuna göre temel hedefleme ve yönelme mantığını geliştirdim, hareket komutlarını güvenilir biçimde iletmek için Raspberry Pi ile Arduino arasında seri haberleşme kurdum ve aracın hareketlerini gerçek zamanlı izleyip görselleştiren basit bir dijital ikiz arayüzü geliştirdim.',
-          tags: ['YOLO', 'Raspberry Pi', 'Arduino', 'C/C++', 'Python', 'Image Processing', 'Serial Communication', 'Digital Twin'],
+          tags: ['YOLO', 'Raspberry Pi', 'Arduino', 'C/C++', 'Python', 'Görüntü İşleme', 'Seri Haberleşme', 'Dijital İkiz'],
           image: '/rover.jpg',
           url: 'https://github.com/mishima2077/cse-396-group2',
         },
@@ -341,7 +335,7 @@ const translations = {
           title: 'Red-Black Tree — Adım Adım Görselleştirici',
           role: 'Eğitim Amaçlı Görselleştirme Aracı',
           desc: 'Red-Black Tree\'nin ekleme sırasında dengesini nasıl koruduğunu anlaşılır kılmak için Java Swing ile geliştirdiğim etkileşimli bir görselleştirme aracı. Yalnızca son ağacı göstermek yerine her işlemi — BST\'ye yerleştirme, yeniden renklendirme ve rotasyonlar — kaydediyor; böylece adımlar arasında ileri geri gidilebiliyor ve her adımda hangi kuralın, hangi düzeltme durumunun (uncle kırmızı, elbow ya da düz çizgi) uygulandığı sade bir dille açıklanıyor. Mevcut düğümü, uncle\'ı ve grandparent\'ı işaretleyen renkli halkalar her durumu bir bakışta görünür kılıyor.',
-          tags: ['Java', 'Swing', 'Data Structures', 'Visualization'],
+          tags: ['Java', 'Swing', 'Veri Yapıları', 'Görselleştirme'],
           image: '/red-black-tree.png',
           url: 'https://github.com/afeyzaayus/Red-Black-Tree-Visualization',
         },
@@ -368,7 +362,7 @@ const translations = {
           title: 'push_swap — İki Stack ile Sıralama',
           role: '42 Projesi',
           desc: '42 kapsamında C ile geliştirdiğim proje: bir sayı listesini yalnızca iki stack ve sınırlı sayıda stack işlemi (swap, push, rotate, reverse rotate) kullanarak mümkün olan en az hamleyle sıralıyorum. İki stack de linked list ile gerçekleştirildi. 70 sayıya kadar, en küçük değeri en kısa yönden üste döndürüp B stack\'ine atıyor, son üç elemanı sıraladıktan sonra hepsini geri alıyorum; 70\'ten büyük girdilerde her sayıya bir sıra numarası (tag) atayıp bitwise radix sort uyguluyorum. Girdi doğrulaması geçersiz formatları, aralık dışı tamsayıları ve tekrar eden sayıları reddediyor.',
-          tags: ['C', 'Linked List', 'Radix Sort', 'Algorithms'],
+          tags: ['C', 'Linked List', 'Radix Sort', 'Algoritmalar'],
           image: '',
           url: 'https://github.com/afeyzaayus/push_swap',
         },
@@ -377,14 +371,14 @@ const translations = {
           title: 'fract-ol — Mandelbrot ve Julia Fraktalları',
           role: '42 Projesi',
           desc: '42 kapsamında C ile yazdığım, Mandelbrot ve Julia fraktallarını MiniLibX ile etkileşimli olarak çizen bir proje. İki küme de aynı kaçış süresi (escape-time) algoritmasını kullanıyor: z² + c işlemini tekrarlayıp her pikseli ne kadar hızlı kaçtığına göre renklendiriyor; Julia sabiti komut satırı argümanlarıyla veriliyor. Pikseller doğrudan bir görüntü tamponuna yazılıyor, fare tekerleği imlecin bulunduğu noktaya doğru yakınlaştırıp uzaklaştırıyor ve ok tuşları görüntüyü kaydırıyor.',
-          tags: ['C', 'MiniLibX', 'Fractals', 'Computer Graphics'],
+          tags: ['C', 'MiniLibX', 'Fraktallar', 'Bilgisayar Grafikleri'],
           image: '/fract-ol.jpg',
           url: 'https://github.com/afeyzaayus/fract-ol',
         },
         {
           year: '2025',
-          title: 'Site Management System',
-          role: 'Backend Developer & Ürün Yöneticisi',
+          title: 'Site Yönetim Sistemi',
+          role: 'Backend Geliştirici & Ürün Yöneticisi',
           desc: 'CSE343 Yazılım Mühendisliği dersi kapsamında ekip olarak geliştirdiğimiz bir site yönetim sistemi: yöneticiler için web paneli, site sakinleri için mobil uygulama. Yöneticiler web panelinden duyuru ekleyebiliyor, aidat ödemelerini manuel olarak girebiliyor ve site sakinlerinin bilgilerini kaydedebiliyor; site sakinleri ise mobil uygulamadan duyuruları görüntüleyip şikayet ve önerilerini yazabiliyor. Backend Node.js (Express.js) ve Supabase PostgreSQL veritabanı ile, web paneli HTML, CSS ve JavaScript ile, mobil uygulama ise Flutter ile geliştirildi. Ürün Yöneticisi olarak ürün planlamasını ve gereksinim analizini yönettim, backend geliştirici olarak sunucu tarafını yazdım ve görev ile iş akışlarını Jira ile takip ettim.',
           tags: ['Node.js', 'Express.js', 'PostgreSQL', 'Supabase', 'Flutter', 'HTML/CSS/JS', 'Ürün Yönetimi', 'Jira'],
           image: '',
@@ -397,24 +391,16 @@ const translations = {
       heading: 'Çalıştığım\nyerler',
       items: [
         {
-          date: 'Tem 2026 –',
+          date: 'Tem 2026 – Ara 2026',
           title: 'Aday Mühendis',
           company: 'TUSMEC — Swarm Robot Technology',
           groups: [
             {
-              heading: 'Oyun, Simülasyon & Dijital İkiz',
-              bullets: [
-                'Unity tabanlı bir robotik simülasyon ortamı geliştiriyor ve robotlarla ilgili senaryoların uygulanmasına katkı sağlıyorum.',
-                'Backend verilerini simülasyon ortamına işleyip entegre ediyorum.',
-                'Tanımlanan Sonlu Durum Makinesi (FSM) mimarisine göre nesne ve sistem davranışlarını uyguluyor ve doğruluyorum.',
-              ],
-            },
-            {
               heading: 'Sürü Zekâsı & Filo Yönetimi',
               bullets: [
-                'ROS/Gazebo tabanlı simüle edilmiş ortamlarda İHA ve İKA sistemlerini geliştirip test ediyorum.',
-                'Otonom robotik sistemler için haritalama ve konumlandırma üzerinde çalışıyorum.',
-                'Farklı arazi ve operasyonel senaryolarda çoklu robot sistemlerinin simülasyonuna ve testine katkı sağlıyorum.',
+                'ROS/Gazebo tabanlı simülasyon ortamlarında İHA ve İKA sistemleri geliştirip test ettim.',
+                'Otonom robotik sistemler için haritalama ve konumlandırma üzerinde çalıştım.',
+                'Farklı arazi ve operasyonel senaryolarda çoklu robot sistemlerinin simülasyonuna ve testine katkı sağladım.',
               ],
             },
           ],
@@ -428,7 +414,7 @@ const translations = {
               heading: '',
               bullets: [
                 'Pygame kullanarak, robotların engellerden kaçınırken önceden belirlenmiş hedeflere yönelmesini sağlayan bir robot simülasyon motoru geliştirdim.',
-                'Otonom rota planlama ve engel kaçınma için Potansiyel Alan tabanlı Artificial Potential Field (PAPF) algoritmasını uyguladım.',
+                'Otonom rota planlama ve engelden kaçınma için klasik Artificial Potential Field (APF) algoritmasını öngörülü bir varyantla (PAPF) geliştirdim.',
                 'Simülasyon motorunu Django ile geliştirilmiş web tabanlı bir kontrol ve görselleştirme paneline entegre ettim.',
                 'Simüle edilen robotik çözümlerin performansını ve verimliliğini değerlendirmek için bir Yatırım Getirisi (ROI) hesaplama modülü geliştirdim.',
                 'Simülasyon, backend servisleri ve web tabanlı görselleştirme bileşenlerinin entegrasyonu üzerinde çalıştım.',
@@ -448,22 +434,22 @@ const translations = {
         },
         {
           name: 'Programlama & Framework\'ler',
-          items: ['C', 'C++', 'Java', 'Node.js', 'Python', 'Django', 'SQL'],
+          items: ['C', 'C++', 'Java', 'Assembly', 'Python', 'Django', 'Node.js', 'Express.js', 'SQL', 'PostgreSQL'],
         },
         {
-          name: 'Simülasyon & Oyun',
-          items: ['Gazebo', 'Unity', 'Pygame'],
+          name: 'Makine Öğrenmesi & Görüntü İşleme',
+          items: ['YOLO', 'Scikit-learn', 'Pandas'],
         },
         {
           name: 'Sistemler & Ağ',
           items: ['Linux / Unix', 'İşletim Sistemi Kavramları', 'Ağ Temelleri'],
         },
         {
-          name: 'Robotik & Otonom Sistemler',
-          items: ['ROS 2', 'ArduPilot', 'Mission Planner', 'MAVLink', 'Haritalama & Konumlandırma', 'Rota Planlama'],
+          name: 'Robotik & Simülasyon',
+          items: ['ROS 2', 'Gazebo', 'Pygame', 'ArduPilot', 'Mission Planner', 'MAVLink', 'Haritalama & Konumlandırma', 'Rota Planlama'],
         },
         {
-          name: 'Araçlar & İşbirliği',
+          name: 'Araçlar & İş Birliği',
           items: ['Git', 'GitHub', 'Docker', 'Postman', 'Jira', 'Agile / Scrum', 'Takım Çalışması', 'Teknik Dokümantasyon'],
         },
       ],
@@ -475,8 +461,8 @@ const translations = {
         {
           date: '2024 –',
           title: 'TEKNOFEST 2026 Uluslararası İHA Yarışması',
-          role: 'GTU Kuzgun Takımı — Sabit Kanat, Yazılım Takımı Üyesi',
-          desc: '2024\'ten beri GTU Kuzgun ekibinde sabit kanat kategorisinde yazılım geliştiriyorum. TEKNOFEST 2026\'da takım olarak dünya dördüncüsü olduk.',
+          role: 'GTÜ Kuzgun Takımı — Sabit Kanat, Yazılım Takımı Lideri',
+          desc: '2024\'ten beri GTÜ Kuzgun\'un sabit kanat kategorisindeki yazılım takımındayım ve şu anda takıma liderlik ediyorum. TEKNOFEST 2026\'da takım olarak dünya dördüncüsü olduk.',
         },
         {
           date: 'Ara 2025',
@@ -488,7 +474,7 @@ const translations = {
           date: 'Nis 2026',
           title: 'ASELSAN Güdüm Sistemleri Speed Bootcamp',
           role: 'Katılımcı',
-          desc: '11 Nisan 2026\'da sektör profesyonellerinden güdüm sistemleri üzerine dinleme ve bazı sistemleri yerinde görme fırsatı buldum.',
+          desc: '11 Nisan 2026\'da sektör profesyonellerini güdüm sistemleri üzerine dinleme ve bazı donanımları yerinde görme fırsatı buldum.',
         },
         {
           date: 'Haz 2026',
@@ -511,6 +497,7 @@ const translations = {
       body: 'Şu an stajlar, iş birlikleri ve ilgi çekici problemler için müsaitim. Aklınızda bir şey varsa duymaktan mutluluk duyarım.',
       email: 'aysefeyzaserbest@gmail.com',
       emailLabel: 'E-posta gönder',
+      linksLabel: 'Çevrimiçi',
       links: [
         { label: 'LinkedIn', href: 'https://linkedin.com/in/ayşe-feyza-serbest-837716253/' },
         { label: 'GitHub', href: 'https://github.com/afeyzaayus' },
@@ -519,6 +506,7 @@ const translations = {
     },
     footer: {
       copy: 'Ayşe Feyza Serbest. Özenle yapıldı.',
+      top: 'Yukarı',
     },
   },
 }
@@ -527,7 +515,8 @@ type Lang = 'en' | 'tr'
 
 type Article = {
   title: string
-  description: string
+  description: Record<Lang, string>
+  award?: Record<Lang, string>
   image: string
   url: string
   source: string
@@ -540,8 +529,10 @@ const HSD_SOURCE = 'Huawei Student Developers Türkiye'
 const articles: Article[] = [
   {
     title: 'Bir Type Casting Hatası Bir Roketi Nasıl Yok Etti?',
-    description:
-      'Ariane 5 roketinin ilk uçuşunda 64 bitlik bir değerin 16 bitlik bir alana sığdırılmaya çalışılmasının yol açtığı taşma hatasının, roketi nasıl yok ettiğini anlatıyor.',
+    description: {
+      en: 'How an overflow error, caused by squeezing a 64-bit value into a 16-bit field, destroyed the Ariane 5 rocket on its maiden flight.',
+      tr: 'Ariane 5 roketinin ilk uçuşunda 64 bitlik bir değerin 16 bitlik bir alana sığdırılmaya çalışılmasının yol açtığı taşma hatasının, roketi nasıl yok ettiğini anlatıyor.',
+    },
     image: 'https://miro.medium.com/v2/resize:fit:500/1*Iecguz7GU-D2bfzczZWBcQ.jpeg',
     url: 'https://medium.com/huawei-student-developers-turkiye/bir-type-casting-hatas%C4%B1-bir-roketi-nas%C4%B1l-yok-etti-5f898cee84d0',
     source: HSD_SOURCE,
@@ -550,8 +541,10 @@ const articles: Article[] = [
   },
   {
     title: 'Mühendislerin Yemini: Demir Yüzük',
-    description:
-      'Kanadalı mühendislerin yemin töreninde taktığı Demir Yüzük geleneğinin kökenini ve mühendislik etiğiyle bağını anlatıyor.',
+    description: {
+      en: 'The origins of the Iron Ring that Canadian engineers receive at their oath ceremony, and its connection to engineering ethics.',
+      tr: 'Kanadalı mühendislerin yemin töreninde taktığı Demir Yüzük geleneğinin kökenini ve mühendislik etiğiyle bağını anlatıyor.',
+    },
     image: '',
     url: 'https://medium.com/huawei-student-developers-turkiye/m%C3%BChendislerin-yemini-demir-y%C3%BCz%C3%BCk-978597c5c76e',
     source: HSD_SOURCE,
@@ -560,8 +553,14 @@ const articles: Article[] = [
   },
   {
     title: 'Bir "Bug" Kaç Can Alır?',
-    description:
-      "Therac-25 radyoterapi cihazındaki yazılım hatalarının 1980'lerde hastalara ölümcül dozda radyasyon verilmesine yol açtığı, bir yazılım hatasının alabileceği en ağır sonucu anlatıyor.",
+    description: {
+      en: 'How software errors in the Therac-25 radiotherapy machine exposed patients to lethal doses of radiation in the 1980s: the gravest outcome a software bug can have.',
+      tr: "Therac-25 radyoterapi cihazındaki yazılım hatalarının 1980'lerde hastalara ölümcül dozda radyasyon verilmesine yol açtığı, bir yazılım hatasının alabileceği en ağır sonucu anlatıyor.",
+    },
+    award: {
+      en: 'HSD Türkiye Medium Author of the Month, June 2026 · Most-read article of the month',
+      tr: 'HSD Türkiye geneli Ayın Medium Yazarı, Haziran 2026 · Ayın en çok okunan yazısı',
+    },
     image: 'https://miro.medium.com/v2/resize:fit:500/1*5IAjK6Q_h2cNs3yD-Kj8fw.png',
     url: 'https://medium.com/huawei-student-developers-turkiye/bir-bug-ka%C3%A7-can-al%C4%B1r-013d88aceeed',
     source: HSD_SOURCE,
@@ -570,8 +569,10 @@ const articles: Article[] = [
   },
   {
     title: "Ay'a İnişi Kurtaran Kadın: Margaret Hamilton",
-    description:
-      "Margaret Hamilton'ın yazdığı önceliklendirme mimarisinin, Apollo 11'in Ay inişi sırasında kritik bir hatayı nasıl yönetip görevi kurtardığını anlatıyor.",
+    description: {
+      en: 'How the prioritization architecture written by Margaret Hamilton handled a critical error during the Apollo 11 Moon landing and saved the mission.',
+      tr: "Margaret Hamilton'ın yazdığı önceliklendirme mimarisinin, Apollo 11'in Ay inişi sırasında kritik bir hatayı nasıl yönetip görevi kurtardığını anlatıyor.",
+    },
     image: 'https://miro.medium.com/v2/resize:fit:700/1*v_woh-xhS6l8JsFVfK7qAg.jpeg',
     url: 'https://medium.com/huawei-student-developers-turkiye/aya-i%CC%87ni%C5%9Fi-kurtaran-kad%C4%B1n-margaret-hamilton-1a6378d8cb41',
     source: HSD_SOURCE,
@@ -580,8 +581,10 @@ const articles: Article[] = [
   },
   {
     title: 'Mars Pathfinder: Küçük Bir Yazılım Hatası Nasıl Krize Yol Açtı?',
-    description:
-      "Mars Pathfinder uzay aracının görev yönetim yazılımında yaşanan 'priority inversion' hatasının ve NASA'nın bunu 'priority inheritance' algoritmasıyla nasıl çözdüğünün hikayesi.",
+    description: {
+      en: "The story of the 'priority inversion' bug in the Mars Pathfinder spacecraft's task management software, and how NASA solved it with 'priority inheritance'.",
+      tr: "Mars Pathfinder uzay aracının görev yönetim yazılımında yaşanan 'priority inversion' hatasının ve NASA'nın bunu 'priority inheritance' algoritmasıyla nasıl çözdüğünün hikayesi.",
+    },
     image: 'https://miro.medium.com/v2/resize:fit:700/1*IOAWciCUjIXcAUGuy71zew.jpeg',
     url: 'https://medium.com/huawei-student-developers-turkiye/mars-pathfinder-k%C3%BC%C3%A7%C3%BCk-bir-yaz%C4%B1l%C4%B1m-hatas%C4%B1-nas%C4%B1l-krize-yol-a%C3%A7t%C4%B1-633346af285e',
     source: HSD_SOURCE,
@@ -589,6 +592,18 @@ const articles: Article[] = [
     date: '03.05.2026',
   },
 ]
+
+// CSS uppercasing follows the element's language: in Turkish "i" becomes "İ".
+// English terms inside Turkish text therefore need their own lang attribute.
+const englishTags = new Set(translations.en.work.projects.flatMap((project) => project.tags))
+
+function BrandLabel({ text }: { text: string }) {
+  return (
+    <span>
+      {text.split(/(GitHub|Medium)/).map((part, i) => (i % 2 ? <span key={i} lang="en">{part}</span> : part))}
+    </span>
+  )
+}
 
 function SunIcon() {
   return (
@@ -623,6 +638,15 @@ function ArrowRightIcon() {
   )
 }
 
+function AwardIcon() {
+  return (
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" style={{ flexShrink: 0 }}>
+      <circle cx="12" cy="8" r="6" />
+      <path d="M8.5 13 7 22l5-3 5 3-1.5-9" />
+    </svg>
+  )
+}
+
 function ExternalLinkIcon() {
   return (
     <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
@@ -640,7 +664,9 @@ const skillIcons: Record<string, string> = {
   Python: 'python',
   Django: 'django',
   SQL: 'sql',
-  Unity: 'unity',
+  PostgreSQL: 'sql',
+  Assembly: 'assembly',
+  'Express.js': 'express',
   'Linux / Unix': 'linux',
   'ROS 2': 'ros',
   Git: 'git',
@@ -674,7 +700,7 @@ function SkillIcon({ name }: { name: string }) {
   )
 }
 
-function ArticleCard({ article, readLabel }: { article: Article; readLabel: string }) {
+function ArticleCard({ article, lang, readLabel }: { article: Article; lang: Lang; readLabel: string }) {
   const [hover, setHover] = useState(false)
 
   return (
@@ -727,6 +753,26 @@ function ArticleCard({ article, readLabel }: { article: Article; readLabel: stri
         >
           {article.title}
         </h3>
+        {article.award && (
+          <p
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '0.5rem',
+              border: '1px solid var(--accent)',
+              borderRadius: '3px',
+              padding: '0.3rem 0.7rem',
+              marginBottom: '0.75rem',
+              fontSize: '0.8rem',
+              lineHeight: 1.5,
+              color: 'var(--accent)',
+              fontWeight: 400,
+            }}
+          >
+            <AwardIcon />
+            {article.award[lang]}
+          </p>
+        )}
         <p
           style={{
             fontSize: '0.9rem',
@@ -740,7 +786,7 @@ function ArticleCard({ article, readLabel }: { article: Article; readLabel: stri
             fontWeight: 300,
           }}
         >
-          {article.description}
+          {article.description[lang]}
         </p>
         <span
           style={{
@@ -753,7 +799,7 @@ function ArticleCard({ article, readLabel }: { article: Article; readLabel: stri
             gap: '0.35rem',
           }}
         >
-          {readLabel} <ExternalLinkIcon />
+          <BrandLabel text={readLabel} /> <ExternalLinkIcon />
         </span>
       </div>
       {article.image && (
@@ -837,6 +883,7 @@ function ProjectMediaCard({ project, viewLabel }: { project: WorkProject; viewLa
           {project.tags.map((tag) => (
             <span
               key={tag}
+              lang={englishTags.has(tag) ? 'en' : 'tr'}
               style={{
                 fontSize: '0.7rem',
                 letterSpacing: '0.06em',
@@ -864,7 +911,7 @@ function ProjectMediaCard({ project, viewLabel }: { project: WorkProject; viewLa
               gap: '0.35rem',
             }}
           >
-            {viewLabel} <ExternalLinkIcon />
+            <BrandLabel text={viewLabel} /> <ExternalLinkIcon />
           </span>
         )}
       </div>
@@ -910,6 +957,10 @@ export default function App() {
       root.classList.remove('dark')
     }
   }, [dark])
+
+  useEffect(() => {
+    document.documentElement.lang = lang
+  }, [lang])
 
   // The browser handles the URL hash before React has rendered the sections, so
   // direct links such as /#writing would otherwise stay at the top of the page.
@@ -1445,7 +1496,7 @@ export default function App() {
               onMouseEnter={(e) => (e.currentTarget.style.borderColor = 'var(--foreground)')}
               onMouseLeave={(e) => (e.currentTarget.style.borderColor = 'var(--border)')}
             >
-              {t.writing.mediumCta} <ArrowRightIcon />
+              <BrandLabel text={t.writing.mediumCta} /> <ArrowRightIcon />
             </a>
           </div>
 
@@ -1466,7 +1517,7 @@ export default function App() {
           ) : (
             <div style={{ display: 'flex', flexDirection: 'column' }}>
               {articles.map((article, i) => (
-                <ArticleCard key={i} article={article} readLabel={t.writing.readOn} />
+                <ArticleCard key={i} article={article} lang={lang} readLabel={t.writing.readOn} />
               ))}
               <div style={{ borderTop: '1px solid var(--border)' }} />
             </div>
@@ -1523,7 +1574,7 @@ export default function App() {
 
             <div>
               <p style={{ fontSize: '0.7rem', letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--muted-foreground)', marginBottom: '1rem', fontWeight: 300 }}>
-                Online
+                {t.contact.linksLabel}
               </p>
               <div style={{ display: 'flex', gap: '1.5rem', flexWrap: 'wrap' }}>
                 {t.contact.links.map((link) => (
@@ -1566,13 +1617,13 @@ export default function App() {
             onMouseEnter={(e) => (e.currentTarget.style.color = 'var(--foreground)')}
             onMouseLeave={(e) => (e.currentTarget.style.color = 'var(--muted-foreground)')}
           >
-            ↑ Top
+            ↑ {t.footer.top}
           </a>
         </div>
       </footer>
 
       <style>{`
-        @media (max-width: 900px) {
+        @media (max-width: 960px) {
           .hidden-mobile { display: none !important; }
           .show-mobile { display: flex !important; }
         }
@@ -1581,7 +1632,7 @@ export default function App() {
             grid-template-columns: 1fr !important;
             gap: 2rem !important;
           }
-          section > div[style*="grid-template-columns: repeat(3"] {
+          section div[style*="grid-template-columns: repeat(3"] {
             grid-template-columns: 1fr !important;
           }
           div[style*="grid-template-columns: 100px 1fr"] {
